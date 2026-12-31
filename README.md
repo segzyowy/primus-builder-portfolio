@@ -1,13 +1,13 @@
-## Primus Builder Portfolio
+# Primus Builder Portfolio
 
-Six projects exploring Primus zkTLS and verifiable web data. Open [index.html](index.html) for the branded project gallery and download [the submission PDF](Primus-Builder-Portfolio.pdf).
+A compact showcase of six projects exploring Primus zkTLS and verifiable web data.
 
-Project repositories
-- [ProofLens](https://github.com/segzyowy/ProofLens) - private source, [live demo](https://prooflens-studio.vercel.app/)
-- [Proof of Balance](https://github.com/segzyowy/primus-proof-of-balance)
-- [Verrify](https://github.com/segzyowy/Primus-verification-app)
-- [BuildCred](https://github.com/dashingluc1/Buildcred)
-- [Primus OKX Verification](https://github.com/segzyowy/primus-okx-verification)
-- [Activity Proof](https://github.com/segzyowy/primus-activity-proof.)
+- **ProofLens** - interactive verification studio with a simulation mode and optional live Primus integration. Source repository is private. [Live demo](https://prooflens-studio.vercel.app/) · [GitHub](https://github.com/segzyowy/ProofLens)
+- **Proof of Balance** - Binance Spot asset balance attestation using the Primus SDK. [GitHub](https://github.com/segzyowy/primus-proof-of-balance)
+- **Verrify** - Binance PnL rate and Spot trade history templates. [GitHub](https://github.com/segzyowy/Primus-verification-app)
+- **BuildCred** - GitHub builder eligibility and Base Sepolia attestation experiment. [GitHub](https://github.com/dashingluc1/Buildcred)
+- **Primus OKX Verification** - configured template attestation and local signature verification. [GitHub](https://github.com/segzyowy/primus-okx-verification)
+- **Activity Proof** - experimental Binance spot-volume claim with task-result checks. [GitHub](https://github.com/segzyowy/primus-activity-proof.)
 
-Simulation and experimental results are labeled. The portfolio does not claim that examples are production credentials.
+The downloadable PDF is Primus-Builder-Portfolio.pdf. Project descriptions preserve their current proof boundaries. Experimental or simulation results are not represented as production credentials.
+
